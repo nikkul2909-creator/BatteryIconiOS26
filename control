@@ -1,0 +1,9 @@
+Package: com.user.ios26battery
+Name: iOS26Battery
+Version: 0.0.1
+Architecture: iphoneos-arm
+Description: iOS 26 style battery icon in the status bar
+Maintainer: user
+Author: user
+Section: Tweaks
+Depends: mobilesubstrate
