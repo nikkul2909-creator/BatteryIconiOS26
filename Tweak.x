@@ -173,6 +173,7 @@ static UIColor *contrastColor(UIColor *c) {
 @end
 
 @interface _UIBatteryView : UIView
+- (void)ios26_sync;
 @end
 
 static const void *kOurViewKey = &kOurViewKey;
